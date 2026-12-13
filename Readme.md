@@ -124,4 +124,9 @@ Setelah selesai, periksa panel **Explorer** di sisi kiri VS Code untuk melihat t
 | `ExecutionPolicy` / skrip `.ps1` diblokir | Kebijakan keamanan PowerShell Windows membatasi aktivasi `.venv`. | Jalankan `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser` di terminal, lalu ulangi aktivasi. |
 | `ImportError: DLL load failed while importing _multiarray_umath` | Ketidakcocokan runtime C++ pada Python versi terlalu baru (misal Python 3.14). | Gunakan `.venv312` berbasis **Python 3.12** seperti pada Langkah 3 di atas. |
 | `Remove-Item : Access to the path 'python.exe' is denied` | Proses Python lama masih berjalan di latar belakang dan mengunci folder `.venv`. | Jalankan `taskkill /F /IM python.exe` di terminal sebelum menghapus folder `.venv` lama, atau buat folder baru bernama `.venv312`. |
-| `[Errno 2] No such file or directory` | Terminal belum berada di folder `metgrav`. | Jalankan `cd C:\Users\garil\Downloads\metgrav` terlebih dahulu sebelum menjalankan skrip. |
+| `[Errno 2] No such file or directory` | Terminal belum berada di folder `metgrav`. | Jalankan `cd C:\Users\garil\Downloads\metgrav` terlebih dahulu sebelum menjalankan skrip. |#   P r o j e c t - B a s e d - L e a r n i n g - G r a v i t y - D a t a - C o r r e c t i o n - a n d - B o u g u e r - A n o m a l y  
+ #   P r o j e c t - B a s e d - L e a r n i n g - G r a v i t y - D a t a - C o r r e c t i o n - a n d - B o u g u e r - A n o m a l y  
+ #   P r o j e c t - B a s e d - L e a r n i n g - G r a v i t y - D a t a - C o r r e c t i o n - a n d - B o u g u e r - A n o m a l y  
+ #   P r o j e c t - B a s e d - L e a r n i n g - G r a v i t y - D a t a - C o r r e c t i o n - a n d - B o u g u e r - A n o m a l y  
+ #   P r o j e c t - B a s e d - L e a r n i n g - G r a v i t y - D a t a - C o r r e c t i o n - a n d - B o u g u e r - A n o m a l y  
+ 
